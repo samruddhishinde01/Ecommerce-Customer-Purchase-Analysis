@@ -115,6 +115,6 @@ The Power BI dashboard provides an interactive way to explore these insights and
 - Automate dashboard data updates
 
 ## Dashboard
-![E-commercer Customer Purchase & Sales Analysis](Dashboard.png)
+![E-commercer Customer Purchase & Sales Analysis](Dashboard1.png)
 
 
